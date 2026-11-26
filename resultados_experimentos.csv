@@ -1,0 +1,23 @@
+dominio,instancia,nome_exibicao,algoritmo,heuristica_usada,encontrou,custo_total,profundidade,nos_expandidos,nos_gerados,tempo_ms
+Rotas Piauí,São Raimundo Nonato -> Parnaíba,BFS,BFS,,True,900.0,11,22,23,0.1834
+Rotas Piauí,São Raimundo Nonato -> Parnaíba,DFS,DFS,,True,942.0,12,19,31,0.1411
+Rotas Piauí,São Raimundo Nonato -> Parnaíba,Busca Gulosa (h_reta),Busca Gulosa,,True,903.0,11,11,19,0.1205
+Rotas Piauí,São Raimundo Nonato -> Parnaíba,A* (h_reta),A*,,True,900.0,11,22,25,0.2037
+8-Puzzle,d=5,BFS,BFS,,True,5.0,5,58,101,0.6276
+8-Puzzle,d=5,DFS,DFS,,True,94239.0,94239,159924,227607,1516.2338
+8-Puzzle,d=5,Busca Gulosa (h1),Busca Gulosa,h1,True,5.0,5,7,17,0.2695
+8-Puzzle,d=5,Busca Gulosa (h2),Busca Gulosa,h2,True,5.0,5,5,12,0.1987
+8-Puzzle,d=5,A* (h1),A*,h1,True,5.0,5,7,17,0.2353
+8-Puzzle,d=5,A* (h2),A*,h2,True,5.0,5,5,12,0.1866
+8-Puzzle,d=10,BFS,BFS,,True,10.0,10,508,825,3.1228
+8-Puzzle,d=10,DFS,DFS,,True,108724.0,108724,119716,190493,1230.2821
+8-Puzzle,d=10,Busca Gulosa (h1),Busca Gulosa,h1,True,34.0,34,1151,1874,14.4195
+8-Puzzle,d=10,Busca Gulosa (h2),Busca Gulosa,h2,True,34.0,34,321,536,4.5799
+8-Puzzle,d=10,A* (h1),A*,h1,True,10.0,10,41,73,0.4854
+8-Puzzle,d=10,A* (h2),A*,h2,True,10.0,10,17,32,0.2405
+8-Puzzle,d=15,BFS,BFS,,True,15.0,15,8399,12579,92.138
+8-Puzzle,d=15,DFS,DFS,,True,65995.0,65995,174171,237079,1949.3429
+8-Puzzle,d=15,Busca Gulosa (h1),Busca Gulosa,h1,True,39.0,39,462,751,7.1694
+8-Puzzle,d=15,Busca Gulosa (h2),Busca Gulosa,h2,True,19.0,19,51,91,1.9442
+8-Puzzle,d=15,A* (h1),A*,h1,True,15.0,15,275,458,5.5779
+8-Puzzle,d=15,A* (h2),A*,h2,True,15.0,15,51,89,1.2216
